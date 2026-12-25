@@ -1,0 +1,14 @@
+{
+  "cv_roc_auc": {
+    "Baseline (no skill)": 0.5,
+    "Logistic regression": 0.846,
+    "Random forest": 0.848
+  },
+  "chosen_model": "Random forest",
+  "test_customers": 1409,
+  "test_roc_auc": 0.843,
+  "test_average_precision": 0.654,
+  "test_churn_rate_pct": 26.5,
+  "top20_churn_rate_pct": 67.3,
+  "top20_share_of_churners_pct": 50.5
+}
